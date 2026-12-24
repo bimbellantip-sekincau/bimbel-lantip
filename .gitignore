@@ -1,0 +1,5 @@
+git init -b main
+git add .
+git commit -m "Versi awal Bimbel Lantip"
+git remote add origin https://github.com/USERNAME/REPO.git
+git push -u origin main
