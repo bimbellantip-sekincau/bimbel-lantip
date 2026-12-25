@@ -1,0 +1,28 @@
+{
+  "nama": "Bimbel Lantip",
+  "kota": "Sekincau",
+  "alamat": "Jl. Pasar Baru1, Giham Sukamaju, Sekincau, Lampung Barat",
+  "whatsapp": "6282279768490",
+  "instagram": "bimbellantip",
+  "warna": {
+    "utama": "#1E5BD8",
+    "aksen": "#FFC93C",
+    "latar": "#F7F9FC"
+  },
+  "jenjang": [
+    "SD kelas 1-6",
+    "SMP",
+    "SMA",
+    "Persiapan TKA dan UTBK"
+  ],
+  "mapel": [
+    "Matematika",
+    "Fisika",
+    "Kimia",
+    "Biologi",
+    "Bahasa Inggris",
+    "Bahasa Indonesia",
+    "Penalaran TKA dan UTBK"
+  ],
+  "rekening": ""
+}
